@@ -24,7 +24,8 @@ DOMAIN-KEYWORD,bybit,🇨🇳 台湾 04
 DOMAIN-KEYWORD,openai.com,🇺🇸 美国 04
 
 DOMAIN-KEYWORD,anthropic.com,🇨🇳 台湾 04
-
+# ==================== spotify 测试 ====================
+DOMAIN-KEYWORD,spotify.com,DIRECT
 DOMAIN-KEYWORD,polymarket,🇭🇰 香港 04
 DOMAIN-KEYWORD,bilibili.com,DIRECT
 DOMAIN-KEYWORD,douyinstatic.com,DIRECT
