@@ -1,0 +1,30 @@
+#!name = Airport Portable
+#!desc = AmyTelecom 的跨订阅版；需要当前配置提供 Exit-HK、Exit-JP、Exit-TW、Exit-US。
+
+[Rule]
+# iCloud 邮件与 Spotify 保持直连。
+DOMAIN,smtp.mail.me.com,DIRECT
+DOMAIN-SUFFIX,mail.me.com,DIRECT
+DOMAIN-SUFFIX,spotify.com,DIRECT
+
+DOMAIN-SUFFIX,18comic.vip,Exit-HK
+DOMAIN-SUFFIX,isafepal.com,Exit-JP
+DOMAIN-SUFFIX,hyperliquid.xyz,Exit-JP
+DOMAIN-SUFFIX,rabby.io,Exit-JP
+DOMAIN-SUFFIX,grok.com,Exit-JP
+DOMAIN-SUFFIX,twitter.com,Exit-JP
+DOMAIN-SUFFIX,X.COM,Exit-JP
+DOMAIN-KEYWORD,deribit,Exit-TW
+DOMAIN-KEYWORD,greeks.live,Exit-JP
+DOMAIN-KEYWORD,bybit,Exit-TW
+DOMAIN-KEYWORD,openai.com,Exit-US
+DOMAIN-KEYWORD,anthropic.com,Exit-US
+DOMAIN-KEYWORD,polymarket,Exit-HK
+DOMAIN-KEYWORD,bilibili.com,DIRECT
+DOMAIN-KEYWORD,douyinstatic.com,DIRECT
+DOMAIN-KEYWORD,douyinpic.com,DIRECT
+DOMAIN-KEYWORD,douyin.com,DIRECT
+DOMAIN-KEYWORD,ttyuyin.com,DIRECT
+DOMAIN-KEYWORD,tt.com,DIRECT
+DOMAIN-KEYWORD,qq.com,DIRECT
+# 不定义 FINAL；未命中的请求继续走主配置的规则。

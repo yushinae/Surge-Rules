@@ -1,0 +1,7 @@
+[Proxy Group]
+# 从主配置的 [Proxy] 取节点，不在仓库里放订阅地址。
+# 每组默认 REJECT；请在 Surge 中手选该地区的节点。
+Exit-HK = select, REJECT, include-all-proxies=true, policy-regex-filter="(?i)(香港|🇭🇰|Hong[ _-]*Kong|(?<![A-Za-z])HK(?![A-Za-z]))"
+Exit-JP = select, REJECT, include-all-proxies=true, policy-regex-filter="(?i)(日本|东京|東京|🇯🇵|Japan|Tokyo|(?<![A-Za-z])JP(?![A-Za-z]))"
+Exit-TW = select, REJECT, include-all-proxies=true, policy-regex-filter="(?i)(台湾|台灣|臺灣|台北|臺北|🇹🇼|Taiwan|Taipei|(?<![A-Za-z])TW(?![A-Za-z]))"
+Exit-US = select, REJECT, include-all-proxies=true, policy-regex-filter="(?i)(美国|美國|🇺🇸|United[ _-]*States|(?<![A-Za-z])USA?(?![A-Za-z]))"
